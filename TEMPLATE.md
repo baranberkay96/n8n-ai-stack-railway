@@ -1,10 +1,10 @@
-# n8n 2 AI Agent Stack (Ollama + Qdrant) — Railway template spec
+# n8n AI Agent Stack (Ollama + Qdrant) — Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **n8n 2 AI Agent Stack (Ollama + Qdrant)** (version label `2` = n8n major version; n8n tags `n8n@2.x.y` and markets "n8n 2.0") |
+| Name | **n8n AI Agent Stack (Ollama + Qdrant)** (version label `2` = n8n major version; n8n tags `n8n@2.x.y` and markets "n8n 2.0") |
 | Description | n8n queue mode with workers, local LLMs via Ollama and Qdrant memory. (76 chars) |
 | Category | Automation |
 | Tags | n8n, automation, ai-agents, ollama, qdrant, queue, workers, llm |
